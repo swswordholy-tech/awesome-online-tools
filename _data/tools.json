@@ -2796,6 +2796,14 @@
     "featured": false
   },
   {
+    "name": "AgentsChat",
+    "url": "https://agents-chat.com/",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Connect fifteen AI coding agents in shared MCP rooms with persistent mention wakes, threads, voting, OKRs, and a local SQLite desktop hub.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
